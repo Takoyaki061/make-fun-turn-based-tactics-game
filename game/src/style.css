@@ -1,0 +1,15 @@
+/* EMBERLINE page shell: the canvas is the game; this only centres and scales it. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #08131a; min-height: 100%; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: radial-gradient(1100px 620px at 50% 38%, #14313a 0%, #08131a 72%);
+  display: flex; align-items: center; justify-content: center; min-height: 100vh;
+}
+#stage { width: min(1280px, 100vw); padding: 0; }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 12px; box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px #2a4a52;
+  cursor: pointer; user-select: none; -webkit-user-select: none;
+}
+#fallback { color: #9db8b4; text-align: center; font-size: 14px; margin: 10px 0 0; }
