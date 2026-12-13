@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Takoyaki061/make-fun-turn-based-tactics-game/rank.svg)
 ![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Takoyaki061/make-fun-turn-based-tactics-game/reward.svg)
 
+Entry for the [Best Turn-Based Tactics Game](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600) bounty on make.fun.
+
 A complete, original turn-based tactics game that plays offline in a desktop
 browser from static files. Five lantern-keepers hold a river crossing —
 one bridge, two fords, pinewoods, hills and healing braziers — against the
